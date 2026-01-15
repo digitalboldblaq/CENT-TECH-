@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Free Business Website in 24 Hours | CENT TECH</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta property="og:title" content="CENT TECH" - Digital Systems & Automation">
+<meta property="og:description" content="We help small businesses build websites, automate processes, and set up smart digital systems.">
+<meta property="og:image" content="https://yourdomain.com/sentec-preview.png">
+<meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="container">
+
+    <h1>Free Business Website in 24 Hours</h1>
+
+    <p class="sub">
+      We help small businesses get online fast.  
+      No stress. No technical talk.  
+      Just a clean website customers can trust.
+    </p>
+
+    <div class="benefits">
+      <p>✓ Your business appears on Google</p>
+      <p>✓ Customers can contact you easily</p>
+      <p>✓ You look professional and serious</p>
+    </div>
+
+    <form id="centtechForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+<input type="text" id="phone" placeholder="WhatsApp Number" required>
+<textarea id="message" placeholder="What do you need help with?" required></textarea>
+
+<button type="submit">Chat With CENT TECH</button>
+
+
+  </section>
+  
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const form = document.getElementById("centtechForm");
+  if (!form) return;
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const sentecNumber = "2348149135502"; // your WhatsApp number
+
+    const text =
+      "Hello CENT TECH,%0A" +
+      "My name is " + name + "%0A" +
+      "My WhatsApp number is " + phone + "%0A" +
+      "I need help with: " + message;
+
+    const url = "https://wa.me/" + sentecNumber + "?text=" + text;
+
+    window.open(url, "_blank");
+  });
+
+});
+</script>
+
+</body>
+</html>
